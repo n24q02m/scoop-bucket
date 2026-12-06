@@ -1,11 +1,15 @@
 # Security Policy
 
-## Supported Versions
-
-Currently, only the latest version of the manifests is supported with security updates.
-
 ## Reporting a Vulnerability
 
-We take the security of our project seriously. If you discover a security vulnerability, please do **not** file a public issue.
+Report privately through GitHub: open the repository's **Security** tab and choose
+**Report a vulnerability**. The report stays visible only to the maintainers until a
+fix ships.
 
-Instead, please report it privately via GitHub Security Advisories or contact the maintainers directly. This allows us time to investigate and fix the vulnerability before it is publicly disclosed.
+Direct link: <https://github.com/n24q02m/scoop-bucket/security/advisories/new>
+
+Please do not open a public issue for a security vulnerability.
+
+If the link above returns a 404, private vulnerability reporting is not enabled yet on
+this repository; open an issue asking for it to be turned on, without describing the
+vulnerability.
