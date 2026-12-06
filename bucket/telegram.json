@@ -1,18 +1,18 @@
 {
-    "version": "4.29.0",
+    "version": "4.30.0",
     "description": "Telegram client and bot MCP server and CLI",
     "homepage": "https://github.com/n24q02m/telegram",
     "license": "Apache-2.0",
     "depends": "uv",
     "url": [
-        "https://files.pythonhosted.org/packages/1b/4b/be448aac8a2be09ed197712a999a3f70662cefd624304afd3cd59061044b/n24q02m_telegram-4.29.0-py3-none-any.whl#/n24q02m_telegram-4.29.0-py3-none-any.whl",
-        "https://raw.githubusercontent.com/n24q02m/scoop-bucket/main/locks/telegram-4.29.0.txt#/requirements.txt",
-        "https://raw.githubusercontent.com/n24q02m/scoop-bucket/main/locks/telegram-4.29.0.build.txt#/build-requirements.txt"
+        "https://files.pythonhosted.org/packages/39/37/32a3d29ecf15fdbd8bc867b19f568adf5a1baa3e510d51f548e8167ce704/n24q02m_telegram-4.30.0-py3-none-any.whl#/n24q02m_telegram-4.30.0-py3-none-any.whl",
+        "https://raw.githubusercontent.com/n24q02m/scoop-bucket/main/locks/telegram-4.30.0.txt#/requirements.txt",
+        "https://raw.githubusercontent.com/n24q02m/scoop-bucket/main/locks/telegram-4.30.0.build.txt#/build-requirements.txt"
     ],
     "hash": [
-        "119d21649a948e0af8079001f17ffc7a0095e37b4c95a83e070faa27ef4dc4cf",
-        "3ac4a74ea0e7159920c45d139f5584911c2c30682eb0c4d05b90072053a6bb61",
-        "fd00a03d4bd81538d5679d51db13804d40eec93f2e5dce439163f1012812b9f3"
+        "cfc6d60cd91aeeeccb2de71050618694426808071c91d589406c114e8562b39f",
+        "e44eec73cdb3a2b84089339bb7496a46d8e6d8a5ef3ac31406b2e3d56648adb9",
+        "72529897b0174d2870894adecdb9d8919d31785193d49276f954c7d61571b419"
     ],
     "installer": {
         "script": [
