@@ -17,6 +17,7 @@
         "script": [
             "# Every dependency is pinned by integrity hash in package-lock.json, resolved by bump.py.",
             "Push-Location $dir",
+            "node -e \"const fs=require('fs'),p=JSON.parse(fs.readFileSync('package.json','utf8'));delete p.devDependencies;fs.writeFileSync('package.json',JSON.stringify(p,null,2)+String.fromCharCode(10))\"",
             "npm ci --omit=dev --ignore-scripts --no-audit --no-fund --loglevel=error",
             "$code = $LASTEXITCODE",
             "Pop-Location",
