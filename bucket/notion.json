@@ -1,16 +1,16 @@
 {
-    "version": "2.48.1",
+    "version": "2.48.2",
     "description": "Notion workspace and document MCP server and CLI",
     "homepage": "https://github.com/n24q02m/notion",
     "license": "Apache-2.0",
     "depends": "nodejs",
     "url": [
-        "https://registry.npmjs.org/@n24q02m/notion/-/notion-2.48.1.tgz",
-        "https://raw.githubusercontent.com/n24q02m/scoop-bucket/main/locks/notion-2.48.1.package-lock.json#/package-lock.json"
+        "https://registry.npmjs.org/@n24q02m/notion/-/notion-2.48.2.tgz",
+        "https://raw.githubusercontent.com/n24q02m/scoop-bucket/main/locks/notion-2.48.2.package-lock.json#/package-lock.json"
     ],
     "hash": [
-        "f7d69ac1c890c3549d2d4d169795facd3520b40b2d25a5ab2407d118f7a04bd4",
-        "cc5722ae5947533ee16993d56790bc67f2e1ab30f6f2d9292a7cf2b260df7ef7"
+        "379579849fc80a5efdc9b451ebf9d7bf91d61a20977bd022d9e6c7d2db77155f",
+        "0e91f38ec8eaf742d16cbed8ecaa221fc30c9d4568235e05d730f4f893231b5d"
     ],
     "extract_dir": "package",
     "installer": {
